@@ -75,7 +75,7 @@
   "dependencies": {
     "lightningcss": "^1.32.0",
     "picomatch": "^4.0.4",
-    "postcss": "^8.5.14",
+    "postcss": "^8.5.15",
     "rolldown": "1.0.1",
     "tinyglobby": "^0.2.16"
   },
@@ -93,10 +93,10 @@
     "@vercel/detect-agent": "^1.2.3",
     "@types/escape-html": "^1.0.4",
     "@types/pnpapi": "^0.0.5",
-    "@vitest/utils": "4.1.5",
-    "@vitejs/devtools": "^0.1.21",
+    "@vitest/utils": "4.1.7",
+    "@vitejs/devtools": "^0.1.24",
     "artichokie": "^0.4.3",
-    "baseline-browser-mapping": "^2.10.29",
+    "baseline-browser-mapping": "^2.10.31",
     "cac": "^7.0.0",
     "chokidar": "^3.6.0",
     "connect": "^3.7.0",
